@@ -2,6 +2,8 @@
 
 > Timbuk-Also LLC is a small independent studio that makes mobile games. Its main game is Pritters: Catch & Collect, a free cozy fishing and creature-collecting game for iPhone.
 
+- Studio home: https://timbukalso.com/
+
 ## Pritters: Catch & Collect
 
 - Platform: iPhone (iOS). Price: free, with optional ads the player chooses to watch and optional in-app purchases.
@@ -21,3 +23,11 @@
 - Support: https://timbukalso.com/pritters/support/
 - Privacy policy: https://timbukalso.com/pritters/privacy/
 - Contact: admin@timbukalso.com
+
+## DOS Horse Racing
+
+- Platform: coming soon to iOS and Android.
+- What it is: a pixel-art horse racing party game with local multiplayer betting. Up to six players share one phone, each with their own bankroll, and take turns betting on races.
+- Simulated gambling: betting uses in-game virtual currency only; no real money is wagered or paid out. Not intended for players under 18.
+- Website: https://timbukalso.com/dos/
+- Privacy policy: https://timbukalso.com/dos/privacy/
