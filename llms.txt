@@ -1,34 +1,40 @@
 # Timbuk-Also LLC
 
-> Timbuk-Also LLC is a small independent studio that makes mobile games. Its main game is Pritters: Catch & Collect, a free cozy fishing and creature-collecting game for iPhone.
+> Timbuk-Also LLC is a one-person independent studio that makes mobile games. Its main game is Pritters: Catch & Collect, a free cozy fishing and creature-collecting game for iPhone.
 
 - Studio home: https://timbukalso.com/
 
 ## Pritters: Catch & Collect
 
-- Platform: iPhone (iOS). Price: free, with optional ads the player chooses to watch and optional in-app purchases.
+- Platform: iPhone (iOS). Price: free, with optional ads the player chooses to watch and optional in-app purchases (Golden Lure, Event Lure, Tackle Boxes).
 - App Store: https://apps.apple.com/app/id6822543541
-- Website: https://timbukalso.com/pritters/
-- What it is: You've moved to Fanwart Village, where everybody fishes, but what they catch are Pritters: twenty odd little water critters living in Fanwart Ponds. Each cast is a short timing game. Hitting more targets on the timing bar gives better odds at rarer Pritters (Common, Uncommon, Rare, Epic, Legendary).
-- Collecting: Every catch goes into your Collection. Catching all twenty unlocks secret forms, for 60 forms in all.
-- Trophies: Elder Harry, the village elder who guides new players, carves a wood, stone and gold trophy for each Pritter at 15, 25 and 35 catches. Trophies are shown in your trophy room.
-- Bait: Each cast costs one Bait Berry. Players earn bait by winning four mini games (Berry Match, Basket Catch, Image Shuffle, Memory Match) or by watching an optional ad. Tackle Boxes are optional bait packs.
-- Power-ups: Casting charges a battery that awards power-ups such as wider targets and a slower marker. The Golden Lure is an optional purchase that guarantees a Pritter form you haven't caught yet.
-- Holidays: During Christmas week (December 18 to 25), some Pritters appear in Santa hats.
-- No account or sign-up. Progress is saved on the device. Playing works offline.
-- How to play (walkthrough): https://timbukalso.com/pritters/guide/
-- Hints and tips most players miss (free berries, junk odds, event odds, Guardian tips): https://timbukalso.com/pritters/tips/
-- All 20 Pritters (one page each): https://timbukalso.com/pritters/collection/
+- Current version: 2.0 (December 2026).
+- What it is: You move to Fanwart Village, where everybody fishes for Pritters, odd little water critters. Each cast is a short timing game: stop a sliding marker in three targets. Landing more targets gives better odds at rarer Pritters (Common, Uncommon, Rare, Epic, Legendary).
+- Pritters: 120 in five areas. Fanwart Ponds has 20 (open from the start). Swamp (Fisher Rank 8), Geyser Basin (Rank 16), Desert Oasis (Rank 24) and Frozen Lake (Rank 32) have 25 each. Newer areas earn 1.5x, 2x, 2.5x and 3x Fisher Rank points.
+- Secret forms: every Pritter has an Underworld and an Auroral form (360 forms in all). They start appearing after you catch every base Pritter in that area.
+- Bait: each cast costs a Bait Berry. Free sources: four mini games (Berry Match, Basket Catch, Image Shuffle, Memory Match), the Berry Garden (3 bushes, 1 berry each every 2 hours), Fisher Rank rewards, finishing areas and Party Pool prizes.
+- Trophies: wood, stone and gold for catching 15, 25 and 35 of a Pritter.
+- Events: the Party Pool hosts Pritter Days (every third Tuesday), New Pritter Sundays (first Sunday of each month), holiday weeks and catch-up Thursdays. Event forms bite about 1 in 150 casts, or for sure with an Event Lure. Launch Party (Sareva, Elder Harry's horse) runs through January 1, 2027.
+- Endgame: catch every Auroral or every Underworld form (120) to call one of two Guardians. Fisher Rank 60, 80 and 85+ make capture attempts easier.
+- No account. Progress saves on the device. Plays offline except the Party Pool, ads and purchases.
+
+## Pages
+
+- Home: https://timbukalso.com/pritters/
+- Complete guide (casting odds, bait, power-ups, rank, forms, trophies, lures, events, Guardians): https://timbukalso.com/pritters/guide/
+- Hints and tips most players miss: https://timbukalso.com/pritters/tips/
+- The five areas and when they open: https://timbukalso.com/pritters/areas/
+- All 120 Pritters by area and rarity (each has its own page at /pritters/<name>/): https://timbukalso.com/pritters/collection/
 - 2027 event schedule: https://timbukalso.com/pritters/events/
+- Support and FAQ: https://timbukalso.com/pritters/support/
 - Press kit: https://timbukalso.com/pritters/press/
-- Support: https://timbukalso.com/pritters/support/
 - Privacy policy: https://timbukalso.com/pritters/privacy/
-- Contact: admin@timbukalso.com
 
 ## DOS Horse Racing
 
-- Platform: coming soon to iOS and Android.
-- What it is: a pixel-art horse racing party game with local multiplayer betting. Up to six players share one phone, each with their own bankroll, and take turns betting on races.
-- Simulated gambling: betting uses in-game virtual currency only; no real money is wagered or paid out. Not intended for players under 18.
-- Website: https://timbukalso.com/dos/
-- Privacy policy: https://timbukalso.com/dos/privacy/
+- A pass-the-phone party game: up to six players bet virtual currency on pixel-art horse races on one phone. Simulated gambling only; no real money. Coming soon to the App Store. Not intended for players under 18.
+- Page: https://timbukalso.com/dos/
+
+## Contact
+
+- admin@timbukalso.com
