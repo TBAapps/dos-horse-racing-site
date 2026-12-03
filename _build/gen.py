@@ -602,7 +602,7 @@ def sitemap_and_llms():
         '- Press kit: https://timbukalso.com/pritters/press/',
         '- Privacy policy: https://timbukalso.com/pritters/privacy/', '',
         '## DOS Horse Racing', '',
-        '- A pass-the-phone party game: up to six players bet virtual currency on pixel-art horse races on one phone. Simulated gambling only; no real money. Coming soon to the App Store. Not intended for players under 18.',
+        '- A pass-the-phone party game: up to six players bet virtual currency on pixel-art horse races on one phone. Simulated gambling only; no real money. Free on the App Store: https://apps.apple.com/us/app/dos-horse-racing/id6797715297. Not intended for players under 18.',
         '- Page: https://timbukalso.com/dos/', '',
         '## Contact', '', '- admin@timbukalso.com', '']
     open(os.path.join(ROOT, 'llms.txt'), 'w').write('\n'.join(lines))
