@@ -32,7 +32,7 @@
 
 ## DOS Horse Racing
 
-- A pass-the-phone party game: up to six players bet virtual currency on pixel-art horse races on one phone. Simulated gambling only; no real money. Free on the App Store: https://apps.apple.com/us/app/dos-horse-racing/id6797715297. Not intended for players under 18.
+- A retro pixel-art horse racing game for iPhone and iPad: pick a horse and bet virtual currency on odds-weighted races that play out live. Simulated gambling only; no real money. Free on the App Store: https://apps.apple.com/us/app/dos-horse-racing/id6797715297. Not intended for players under 18.
 - Page: https://timbukalso.com/dos/
 
 ## Contact
